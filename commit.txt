@@ -1,4 +1,1 @@
-git config --global user.name "DianaVillalobos"
-git config --global user.email "20233tn146@utez.edu.mx"
-
-commit 1
+commit 1: 4:40
